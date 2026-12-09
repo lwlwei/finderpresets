@@ -3,22 +3,22 @@
     <channel>
         <title>FinderPresets</title>
         <item>
-            <title>2.4.8</title>
-            <pubDate>Tue, 08 Dec 2026 17:06:38 -0800</pubDate>
-            <sparkle:version>100</sparkle:version>
-            <sparkle:shortVersionString>2.4.8</sparkle:shortVersionString>
+            <title>2.4.9</title>
+            <pubDate>Tue, 08 Dec 2026 19:46:21 -0800</pubDate>
+            <sparkle:version>101</sparkle:version>
+            <sparkle:shortVersionString>2.4.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://lwlwei.github.io/finderpresets/notes/2.4.8.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://lwlwei.github.io/finderpresets/notes/2.4.8.zh.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="zh-Hant">https://lwlwei.github.io/finderpresets/notes/2.4.8.zhHant.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ja">https://lwlwei.github.io/finderpresets/notes/2.4.8.ja.html</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.8/FinderPresets-2.4.8.dmg" length="11712269" type="application/octet-stream" sparkle:edSignature="Y+D+XhFrFNoLrfLU38zM/dsaixPQSCEDwLvWtUNJJSfy9DSMIi8d/NCCvmiIy81ZBD7F5+k9iTVneJrf+7n4Aw=="/>
+            <sparkle:releaseNotesLink>https://lwlwei.github.io/finderpresets/notes/2.4.9.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://lwlwei.github.io/finderpresets/notes/2.4.9.zh.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hant">https://lwlwei.github.io/finderpresets/notes/2.4.9.zhHant.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://lwlwei.github.io/finderpresets/notes/2.4.9.ja.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.9/FinderPresets-2.4.9.dmg" length="11726793" type="application/octet-stream" sparkle:edSignature="VBw3SutgtVTdFVgySwMzcXdmUT2NLogS6mj+iERVEkr8brMjzn+Cd3CcTb7HWy6YWLxPhXzvu4UpzdxPar8zAQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.8/FinderPresets100-99.delta" sparkle:deltaFrom="99" length="1742354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g0PXjF0p4L9ap1W/uakChPdvmbQakyxV3XqV/j4l4m43+6B1CjFnmdOnwfqbtsrFymB+0WdstDoax4lyRv6ABA=="/>
-                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.8/FinderPresets100-98.delta" sparkle:deltaFrom="98" length="1857118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8pmEZXBlmk0bYxBQ03ioYFuR6ndG2QaZu/ozfkRqfsYrdsf+uFW96seAj7pozZnjOr94t0c8fTYJPrGMv+7DCQ=="/>
-                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.8/FinderPresets100-97.delta" sparkle:deltaFrom="97" length="1873846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KOXjYeiOhhJdmTcC2il08o5ayMIAy3mf//O7UFY6Kn9Z84hj/iX2jKp0RQpYmwv7OH+OoNRUzbiz8ReaP5K6AA=="/>
-                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.8/FinderPresets100-96.delta" sparkle:deltaFrom="96" length="1946434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/6y87g1yHBTbukBkJEgTIMnQU0pf0jPzA3Ps+JrwIGasO8eb+6qmeRoR7YsSGOwf/1Gb58VD3XMKNx0y0scJCA=="/>
-                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.8/FinderPresets100-95.delta" sparkle:deltaFrom="95" length="2011882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GEv/FWf2NHT+avPI2DjzUFs5RAJDQEbzEkrRSATVMJlcQ+zVTqIUf3yoTws+nUISNwL80qi+oHrs43U51FK5BQ=="/>
+                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.9/FinderPresets101-100.delta" sparkle:deltaFrom="100" length="1167354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3g8fF7GwNIsZJPAI70z4xvORauAYKi4P6LlNYdRCBTUIxEwjXPRlB7XtU5Ec3mzDEgBFonSYQdFuAoBR3+z7Dw=="/>
+                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.9/FinderPresets101-99.delta" sparkle:deltaFrom="99" length="1773282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4Ya5IXUiOxB7XZqcOrnpP19g6omK7AD+9zO+YKW4iWGB353igPzr2/SaozzdqXpzz9aiJw+nGfXbYVCa4nh3Dw=="/>
+                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.9/FinderPresets101-98.delta" sparkle:deltaFrom="98" length="1884750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p6Xi3/6cVmWzEO5zQyVrpAujCsCIKkl1CRSvcWx5aXd3vcIPIFxqcerSnRcR2pYDlr1r4PrPmOflH2pKxK/gBg=="/>
+                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.9/FinderPresets101-97.delta" sparkle:deltaFrom="97" length="1923614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K79lM0uvr9oq8KYKqujtCxdskPjq9kBiKpllsgevMONM3PGA/8D9+IWKKo/UqxJDcivPnayjKL24xAOarGhxBQ=="/>
+                <enclosure url="https://github.com/lwlwei/finderpresets/releases/download/v2.4.9/FinderPresets101-96.delta" sparkle:deltaFrom="96" length="1977154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ogd/SKG5niC+nFu5k6fCX+txMriWqsPQ/CiLX6GimNNwEmdi6CJDYxRKYLi0XvgSTrQMA06B6siucZBZ+3tgBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
